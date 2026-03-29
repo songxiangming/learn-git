@@ -1,2 +1,4 @@
+from location import get_location
+
 def greet():
-    print("Hello, World! :)")
+    print(f"Hello, World from {get_location()}! :)")
